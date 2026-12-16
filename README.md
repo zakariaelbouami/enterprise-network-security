@@ -107,7 +107,7 @@ Chaque ACL commence par deux règles indispensables : l'autorisation du DHCP (`u
 
 L'accès au réseau de management n'est autorisé qu'au département Informatique : l'ACL du VLAN 10 le bloque pour l'Administration.
 
-![Trunk durci](screenshots/10-trunk-durci.png)
+
 ![VLAN 99 et 999](screenshots/11-vlan-99-999.png)
 
 ![Port security](screenshots/13-port-security.png)
