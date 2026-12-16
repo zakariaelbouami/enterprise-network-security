@@ -61,7 +61,7 @@ Le serveur d'application a l'adresse fixe **192.168.20.5** (VLAN 20). Les postes
 Création des VLAN, affectation des ports en mode access et trunk 802.1Q vers le routeur.
 
 ![show vlan brief](screenshots/02-vlan-brief.png)
-![show interfaces trunk](screenshots/03-trunk.png)
+
 
 ### 2. Routage inter-VLAN (router-on-a-stick)
 
@@ -109,7 +109,7 @@ L'accès au réseau de management n'est autorisé qu'au département Informatiqu
 
 ![Trunk durci](screenshots/10-trunk-durci.png)
 ![VLAN 99 et 999](screenshots/11-vlan-99-999.png)
-![Ports éteints](screenshots/12-ports-disabled.png)
+
 ![Port security](screenshots/13-port-security.png)
 ![SSH depuis Informatique](screenshots/14-ssh-info1-vers-routeur.png)
 ![SSH refusé depuis Administration](screenshots/15-ssh-admin1-refuse.png)
@@ -156,8 +156,6 @@ enterprise-network-security/
 │   ├── sw-core.txt                   # running-config du switch (nettoyée)
 │   └── r1-gw.txt                     # running-config du routeur (nettoyée)
 ├── screenshots/                      # preuves (01 à 15)
-└── docs/
-    └── matrice-des-flux.md
 ```
 
 ## Auteur
